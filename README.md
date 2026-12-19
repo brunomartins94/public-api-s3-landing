@@ -140,4 +140,4 @@ Depois de revisar o plano, a aplicação é feita com o mesmo comando, trocando 
 
 ## 🔗 Publicação e referências
 
-Este projeto faz parte do laboratório de engenharia de dados de Bruno Martins. A publicação inclui este repositório, uma postagem resumida no LinkedIn e a [nota técnica sobre a landing zone](https://brunomartins94.github.io/notas/api-s3-landing-zone/) com decisões, trade-offs e aprendizados.
+Este projeto faz parte do laboratório de engenharia de dados de Bruno Martins. A publicação inclui este repositório, uma postagem resumida no LinkedIn e a [nota técnica sobre a landing zone](https://blog.martinsbruno.com.br/notas/api-s3-landing-zone/) com decisões, trade-offs e aprendizados.
